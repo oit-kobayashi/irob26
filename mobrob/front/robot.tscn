@@ -6,11 +6,10 @@
 radius = 20.09975
 
 [node name="Robot" type="CharacterBody2D" unique_id=464073839]
-rotation = 1.1309733
 script = ExtResource("1_3cn6f")
 
 [node name="Body" type="Polygon2D" parent="." unique_id=1590064171]
-polygon = PackedVector2Array(20, 4, 18, 10, 16, 14, 14, 16, 10, 18, 4, 20, -4, 20, -10, 18, -14, 16, -16, 14, -18, 10, -20, 4, -20, -4, -18, -10, -16, -14, -14, -16, -10, -18, -4, -20, 4, -20, 10, -18, 14, -16, 16, -14, 18, -10, 20, -4)
+polygon = PackedVector2Array(20, 4, 16, 12, 12, 16, 4, 20, -4, 20, -12, 16, -16, 12, -20, 4, -20, -4, -16, -12, -12, -16, -4, -20, 4, -20, 12, -16, 16, -12, 20, -4)
 
 [node name="Head" type="Polygon2D" parent="." unique_id=1796401391]
 color = Color(1, 0, 0, 1)
