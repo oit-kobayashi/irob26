@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c84wqwd4atfid"]
+
+[ext_resource type="Script" uid="uid://nbeiwebi7o0i" path="res://robot.gd" id="1_3cn6f"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v4p0i"]
+radius = 20.09975
+
+[node name="Robot" type="CharacterBody2D" unique_id=464073839]
+rotation = 1.1309733
+script = ExtResource("1_3cn6f")
+
+[node name="Body" type="Polygon2D" parent="." unique_id=1590064171]
+polygon = PackedVector2Array(20, 4, 18, 10, 16, 14, 14, 16, 10, 18, 4, 20, -4, 20, -10, 18, -14, 16, -16, 14, -18, 10, -20, 4, -20, -4, -18, -10, -16, -14, -14, -16, -10, -18, -4, -20, 4, -20, 10, -18, 14, -16, 16, -14, 18, -10, 20, -4)
+
+[node name="Head" type="Polygon2D" parent="." unique_id=1796401391]
+color = Color(1, 0, 0, 1)
+polygon = PackedVector2Array(20, 8, 32, 0, 20, -8, 22, 0)
+uv = PackedVector2Array(-140.66635, -23.333328)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2064309654]
+shape = SubResource("CircleShape2D_v4p0i")
