@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://ck3qb4iwjdkik"]
+
+[ext_resource type="PackedScene" uid="uid://c84wqwd4atfid" path="res://robot.tscn" id="1_wtcfe"]
+
+[node name="Field" type="Node2D" unique_id=179954659]
+
+[node name="Robot" parent="." unique_id=464073839 instance=ExtResource("1_wtcfe")]
+motion_mode = 1
+
+[node name="WallTop" type="StaticBody2D" parent="." unique_id=64531865]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="WallTop" unique_id=58548835]
+polygon = PackedVector2Array(-180, -160, 180, -160, 180, -180, -180, -180)
+
+[node name="Polygon2D" type="Polygon2D" parent="WallTop" unique_id=577805597]
+polygon = PackedVector2Array(-180, -160, 180, -160, 180, -180, -180, -180)
+
+[node name="WallBottom" type="StaticBody2D" parent="." unique_id=21973815]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="WallBottom" unique_id=1266800415]
+polygon = PackedVector2Array(-180, 160, 180, 160, 180, 140, -180, 140)
+
+[node name="Polygon2D" type="Polygon2D" parent="WallBottom" unique_id=110654532]
+position = Vector2(0, 320)
+polygon = PackedVector2Array(-180, -160, 180, -160, 180, -180, -180, -180)
+
+[node name="WallLeft" type="StaticBody2D" parent="." unique_id=1901844147]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="WallLeft" unique_id=775411751]
+position = Vector2(-20, -300)
+polygon = PackedVector2Array(-180, 440, -160, 440, -160, 140, -180, 140)
+
+[node name="Polygon2D" type="Polygon2D" parent="WallLeft" unique_id=2143138089]
+position = Vector2(-20, 20)
+polygon = PackedVector2Array(-180, 120, -160, 120, -160, -180, -180, -180)
+
+[node name="WallRight" type="StaticBody2D" parent="." unique_id=898162926]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="WallRight" unique_id=790255543]
+position = Vector2(360, -300)
+polygon = PackedVector2Array(-10, 430, 20, 430, -160, 140, -180, 140)
+
+[node name="Polygon2D" type="Polygon2D" parent="WallRight" unique_id=496568049]
+position = Vector2(360, 20)
+polygon = PackedVector2Array(-10, 110, 20, 110, -160, -180, -180, -180)

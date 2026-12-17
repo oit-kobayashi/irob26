@@ -18,3 +18,11 @@ uv = PackedVector2Array(-140.66635, -23.333328)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2064309654]
 shape = SubResource("CircleShape2D_v4p0i")
+
+[node name="WheelL" type="Polygon2D" parent="." unique_id=699025959]
+color = Color(0.53333336, 0.53333336, 0.53333336, 1)
+polygon = PackedVector2Array(-12, -20, 12, -20, 12, -24, -12, -24)
+
+[node name="WheelR" type="Polygon2D" parent="." unique_id=1406516148]
+color = Color(0.53333336, 0.53333336, 0.53333336, 1)
+polygon = PackedVector2Array(-12, 20, -12, 24, 12, 24, 12, 20)

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c7yd5uekqdcml"]
+
+[ext_resource type="PackedScene" uid="uid://ck3qb4iwjdkik" path="res://field.tscn" id="1_yeyli"]
+
+[node name="MobRob" type="Node2D" unique_id=492139202]
+
+[node name="Field" parent="." unique_id=179954659 instance=ExtResource("1_yeyli")]
+position = Vector2(250, 250)
