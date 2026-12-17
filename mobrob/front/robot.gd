@@ -1,24 +1,28 @@
 extends CharacterBody2D
 
-
-const SPEED = 300.0
-const JUMP_VELOCITY = -400.0
-
+var vr = 0
+var vl = 0
+const ACC = 30
+const R = 0.2
+const MMP = 0.01  # meter per pixel
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
-	if not is_on_floor():
-		# velocity += get_gravity() * delta
-		pass
-
-	# Handle jump.
-	if Input.is_action_just_pressed("ui_accept") and is_on_floor():
-		velocity.y = JUMP_VELOCITY
-
 	if Input.is_action_pressed("ui_up"):
-		var v0 = Vector2(1, 0)
-		var v = v0.rotated(rotation)
-		position += v * SPEED * delta
+		vr += ACC * delta
+		vl += ACC * delta
+	if Input.is_action_pressed("ui_left"):
+		vr += ACC * delta
+		vl -= ACC * delta
+	if Input.is_action_pressed("ui_right"):
+		vr -= ACC * delta
+		vl += ACC * delta
+	if Input.is_action_pressed("ui_down"):
+		vr -= (vr * 0.9) * delta
+		vl -= (vl * 0.9) * delta
 
+
+	var v0 = Vector2(1, 0).rotated(rotation)
+	velocity = v0 * (vr + vl) * 0.5
+	rotation -= (vr - vl) / (2 * R / MMP) * delta
 	
 	move_and_slide()

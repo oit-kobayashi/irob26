@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dvxa68ey2fje3"]
+
+[ext_resource type="PackedScene" uid="uid://c84wqwd4atfid" path="res://robot.tscn" id="1_0cutk"]
+
+[node name="Field" type="Node2D" unique_id=1132452875]
+
+[node name="Robot" parent="." unique_id=464073839 instance=ExtResource("1_0cutk")]
+
+[node name="WallTop" type="StaticBody2D" parent="." unique_id=64545939]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="WallTop" unique_id=1817391197]
+polygon = PackedVector2Array(-300, -220, 300, -220, 300, -240, -300, -240)
+
+[node name="Polygon2D" type="Polygon2D" parent="WallTop" unique_id=445118295]
+polygon = PackedVector2Array(-300, -220, 300, -220, 300, -240, -300, -240)
+
+[node name="WallBottom" type="StaticBody2D" parent="." unique_id=316306350]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="WallBottom" unique_id=253079994]
+position = Vector2(0, 400)
+polygon = PackedVector2Array(-300, -220, 300, -220, 300, -240, -300, -240)
+
+[node name="Polygon2D" type="Polygon2D" parent="WallBottom" unique_id=647036549]
+position = Vector2(0, 400)
+polygon = PackedVector2Array(-300, -220, 300, -220, 300, -240, -300, -240)
+
+[node name="WallLeft" type="StaticBody2D" parent="." unique_id=1131656497]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="WallLeft" unique_id=1793290203]
+position = Vector2(-20, 20)
+polygon = PackedVector2Array(-300, 140, -280, 140, -280, -240, -300, -240)
+
+[node name="Polygon2D" type="Polygon2D" parent="WallLeft" unique_id=95456576]
+position = Vector2(-20, 20)
+polygon = PackedVector2Array(-300, 140, -280, 140, -280, -240, -300, -240)
+
+[node name="WallRight" type="StaticBody2D" parent="." unique_id=1332500817]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="WallRight" unique_id=1924873915]
+position = Vector2(600, 20)
+polygon = PackedVector2Array(-300, 140, -280, 140, -280, -240, -340, -240)
+
+[node name="Polygon2D" type="Polygon2D" parent="WallRight" unique_id=1057525802]
+position = Vector2(600, 20)
+polygon = PackedVector2Array(-300, 140, -280, 140, -280, -240, -340, -240)
