@@ -55,6 +55,7 @@ func _process(delta):
 	p.x -= position.x
 	p.y -= position.y
 	p.z -= rotation
+	p = p.rotated(Vector3i(0, 0, 1), -rotation)
 	bodyEst.position.x = p.x
 	bodyEst.position.y = p.y
 	bodyEst.rotation = p.z
